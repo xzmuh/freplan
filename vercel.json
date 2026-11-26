@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/products", "destination": "/produtos", "permanent": true },
+    { "source": "/about", "destination": "/sobre", "permanent": true },
+    { "source": "/contact", "destination": "/contato", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "freplan.com.br" }], "destination": "https://www.freplan.com.br/:path*", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

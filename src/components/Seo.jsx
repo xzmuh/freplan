@@ -4,28 +4,7 @@ import { useLocation } from 'react-router-dom';
 const siteName = 'Freplan';
 const baseTitle = siteName;
 
-const routeSeo = {
-  '/': {
-    title: 'Freplan | Usinagem de Peças Sob Medida',
-    description:
-      'Freplan: usinagem de peças sob medida em Agudos, região de Bauru/SP. Tornearia, fabricação de peças industriais, engrenagens, eixos, roldanas e inox.',
-  },
-  '/products': {
-    title: 'Freplan | Peças Industriais Sob Medida',
-    description:
-      'Catálogo Freplan de usinagem de peças sob medida: engrenagens, eixos, roldanas, helicóides, moldes, peças em inox, bicos de envase e componentes industriais.',
-  },
-  '/about': {
-    title: 'Freplan | Usinagem, Tornearia e Soluções Industriais',
-    description:
-      'Conheça a Freplan em Agudos/SP, empresa que desde 2000 atua com usinagem de peças sob medida, tornearia e soluções industriais para a região de Bauru/SP.',
-  },
-  '/contact': {
-    title: 'Freplan | Orçamento de Usinagem de Peças Sob Medida',
-    description:
-      'Fale com a Freplan para orçamento de usinagem de peças sob medida, tornearia, fabricação industrial, manutenção e peças de reposição em Agudos, Bauru/SP e todo o Brasil.',
-  },
-};
+import { routeSeo } from '../seo.js';
 
 function upsertMeta(selector, attributes) {
   let element = document.head.querySelector(selector);
@@ -71,10 +50,10 @@ export default function Seo() {
 
   useEffect(() => {
     const seo = routeSeo[location.pathname] || routeSeo['/'];
-    const origin = window.location.origin;
-    const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
-    const routePath = location.pathname === '/' ? '' : location.pathname;
-    const pageUrl = `${origin}${basePath}/#${routePath || '/'}`;
+    // endereço oficial sempre com www (o mesmo do sitemap), nunca o da prévia da Vercel
+    const origin = 'https://www.freplan.com.br';
+    const basePath = '';
+    const pageUrl = `${origin}${location.pathname === '/' ? '/' : location.pathname}`;
     const imageUrl = `${origin}${basePath}/img/card-social.jpg`;
     const logoUrl = `${origin}${basePath}/img/brand/freplan-logomarca.png`;
 

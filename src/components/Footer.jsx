@@ -5,30 +5,30 @@ const navGroups = [
     title: 'Navegação',
     links: [
       ['Home', '/'],
-      ['Produtos', '/products'],
-      ['Sobre nós', '/about'],
-      ['Contato', '/contact'],
+      ['Produtos', '/produtos'],
+      ['Sobre nós', '/sobre'],
+      ['Contato', '/contato'],
     ],
   },
   {
     title: 'Soluções',
     links: [
-      ['Usinagem', '/products'],
-      ['Tornearia', '/products'],
-      ['Fresagem', '/products'],
-      ['Envio nacional', '/contact'],
-      ['Eixos', '/products'],
-      ['Engrenagens', '/products'],
-      ['Peças sob medida', '/products'],
+      ['Usinagem', '/produtos'],
+      ['Tornearia', '/produtos'],
+      ['Fresagem', '/produtos'],
+      ['Envio nacional', '/contato'],
+      ['Eixos', '/produtos'],
+      ['Engrenagens', '/produtos'],
+      ['Peças sob medida', '/produtos'],
     ],
   },
   {
     title: 'Atendimento',
     links: [
-      ['Orçamento técnico', '/contact'],
-      ['Fabricação sob medida', '/products'],
-      ['Manutenção industrial', '/products'],
-      ['Projetos por amostra', '/products'],
+      ['Orçamento técnico', '/contato'],
+      ['Fabricação sob medida', '/produtos'],
+      ['Manutenção industrial', '/produtos'],
+      ['Projetos por amostra', '/produtos'],
     ],
   },
 ];
@@ -88,7 +88,7 @@ export default function Footer() {
               </a>
               <Link
                 className="flex min-h-12 items-center justify-center border-2 border-primary px-md py-sm font-label-bold text-label-bold uppercase text-primary transition-all hover:bg-primary hover:text-white active:scale-[0.98]"
-                to="/products"
+                to="/produtos"
               >
                 Ver catálogo
               </Link>

@@ -218,7 +218,7 @@ export default function Home() {
 
           <div className="mb-md grid grid-cols-[1.15fr_0.85fr] gap-xs md:hidden">
             <a
-              href={`${assetBase}#/products`}
+              href={'/produtos'}
               className="group relative min-h-[164px] overflow-hidden border-2 border-primary bg-surface-container active:scale-[0.99]"
               aria-label="Conheça as soluções industriais da Freplan"
             >
@@ -238,7 +238,7 @@ export default function Home() {
             </a>
             <div className="grid gap-xs">
               <a
-                href={`${assetBase}#/products`}
+                href={'/produtos'}
                 className="relative min-h-[78px] overflow-hidden border border-outline-variant bg-surface-container active:scale-[0.99]"
                 aria-label="Ver engrenagens industriais"
               >
@@ -253,7 +253,7 @@ export default function Home() {
                 <span className="absolute bottom-xs left-xs font-label-bold text-[10px] uppercase tracking-widest text-secondary">Engrenagens</span>
               </a>
               <a
-                href={`${assetBase}#/products`}
+                href={'/produtos'}
                 className="relative min-h-[78px] overflow-hidden border border-outline-variant bg-surface-container active:scale-[0.99]"
                 aria-label="Ver peças em inox"
               >
@@ -271,7 +271,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 gap-sm max-w-xl sm:flex sm:flex-row">
-            <button onClick={() => window.open(`${assetBase}#/products`, '_blank')} className="group flex min-h-14 w-full items-center justify-center gap-xs bg-primary px-md py-sm font-label-bold text-label-bold uppercase text-white transition-all hover:bg-white hover:text-black active:scale-[0.98] sm:w-auto md:min-h-12 md:text-secondary">
+            <button onClick={() => window.open('/produtos', '_blank')} className="group flex min-h-14 w-full items-center justify-center gap-xs bg-primary px-md py-sm font-label-bold text-label-bold uppercase text-white transition-all hover:bg-white hover:text-black active:scale-[0.98] sm:w-auto md:min-h-12 md:text-secondary">
               Conheça nossas soluções
               <span className="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
             </button>
@@ -307,7 +307,7 @@ export default function Home() {
                 {categoryRailLoop.map((category, index) => (
                   <a
                     key={`${category.title}-${index}`}
-                    href={`${assetBase}#/products`}
+                    href={'/produtos'}
                     className="group grid w-[250px] shrink-0 grid-cols-[82px_1fr] overflow-hidden border border-outline-variant bg-surface-container transition-all hover:border-primary active:scale-[0.98]"
                     aria-label={`Ver produtos de ${category.title}`}
                     onClick={handleCategoryClick}
@@ -336,7 +336,7 @@ export default function Home() {
             </div>
 
             <a
-              href={`${assetBase}#/products`}
+              href={'/produtos'}
               className="mx-margin flex min-h-12 items-center justify-center gap-xs border-2 border-primary bg-primary px-md py-sm font-label-bold text-label-bold uppercase text-white transition-all hover:bg-white hover:text-black active:scale-[0.98] lg:mx-0"
             >
               Ver produtos

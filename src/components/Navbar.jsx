@@ -36,9 +36,9 @@ export default function Navbar() {
 
         <div className="hidden md:flex gap-lg">
           <Link to="/" className={getLinkClass('/')}>Home</Link>
-          <Link to="/about" className={getLinkClass('/about')}>Sobre nós</Link>
-          <Link to="/products" className={getLinkClass('/products')}>Soluções</Link>
-          <Link to="/contact" className={getLinkClass('/contact')}>Contato</Link>
+          <Link to="/sobre" className={getLinkClass('/sobre')}>Sobre nós</Link>
+          <Link to="/produtos" className={getLinkClass('/produtos')}>Soluções</Link>
+          <Link to="/contato" className={getLinkClass('/contato')}>Contato</Link>
         </div>
 
         <button onClick={() => window.open('https://wa.me/5514998701514', '_blank')} className="hidden md:inline-flex bg-primary-container text-on-primary-container font-label-bold text-label-bold uppercase px-lg py-sm hover:bg-white hover:text-black transition-all duration-150 active:scale-95 border-b-4 border-primary">
@@ -63,9 +63,9 @@ export default function Navbar() {
       <div className={`md:hidden overflow-hidden transition-[max-height,opacity] duration-300 ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
         <div className="pt-sm pb-xs">
           <Link to="/" onClick={() => setIsMenuOpen(false)} className={mobileLinkClass('/')}>Home</Link>
-          <Link to="/about" onClick={() => setIsMenuOpen(false)} className={mobileLinkClass('/about')}>Sobre nós</Link>
-          <Link to="/products" onClick={() => setIsMenuOpen(false)} className={mobileLinkClass('/products')}>Soluções</Link>
-          <Link to="/contact" onClick={() => setIsMenuOpen(false)} className={mobileLinkClass('/contact')}>Contato</Link>
+          <Link to="/sobre" onClick={() => setIsMenuOpen(false)} className={mobileLinkClass('/sobre')}>Sobre nós</Link>
+          <Link to="/produtos" onClick={() => setIsMenuOpen(false)} className={mobileLinkClass('/produtos')}>Soluções</Link>
+          <Link to="/contato" onClick={() => setIsMenuOpen(false)} className={mobileLinkClass('/contato')}>Contato</Link>
           <button
             onClick={() => window.open('https://wa.me/5514998701514', '_blank')}
             className="mt-sm w-full bg-primary-container text-on-primary-container font-label-bold text-label-bold uppercase px-md py-sm transition-all active:scale-[0.98] border-b-4 border-primary"
